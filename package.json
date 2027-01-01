@@ -1,0 +1,27 @@
+{
+  "name": "smm-reseller-panel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "White-label SMM reseller panel: storefront + MooniePay checkout + supplier API auto-fulfilment",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "mock:supplier": "node scripts/mock-supplier.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "pg": "^8.23.1",
+    "pg-mem": "^3.0.14",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.3"
+  }
+}
